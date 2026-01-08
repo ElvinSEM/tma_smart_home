@@ -1,0 +1,18 @@
+# Ruby
+/.bundle
+/vendor/bundle
+/log/*
+/tmp/*
+/storage
+
+# Rails credentials
+config/master.key
+
+# Node / Yarn
+node_modules
+.yarn
+.pnp.*
+yarn-error.log
+
+# OS
+.DS_Store

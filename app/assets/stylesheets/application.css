@@ -1,0 +1,9 @@
+/* Tailwind v4 syntax */
+
+@import "tailwindcss/preflight";   /* заменяет @tailwind base */
+@import "tailwindcss/utilities";   /* заменяет @tailwind utilities */
+
+/* Дополнительные кастомные стили */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
